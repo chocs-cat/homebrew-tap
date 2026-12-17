@@ -3,8 +3,8 @@ class CorralHerdr < Formula
 
   desc "Round up your projects into herdr workspaces"
   homepage "https://github.com/chocs-cat/corral"
-  url "https://files.pythonhosted.org/packages/17/31/3cf2d247395ab66fda44e6ed662bf9e1db9c9001f1d4ac7ac6dbc0d59068/corral_herdr-0.11.0.tar.gz"
-  sha256 "ca6404de68250c4b41b071640fbedd1681683f69d7c5ade5025f4de723fa3cb5"
+  url "https://files.pythonhosted.org/packages/90/4f/db36dd775ee2de6caec8af73bc19b506304f0f50d25695aaefc34e063abb/corral_herdr-0.12.0.tar.gz"
+  sha256 "4f13ca808c7bce4070ef10cad240a2d5f09752babb21a576f83bf7900f2c442d"
   license "MIT"
 
   depends_on "python@3.14"
@@ -52,8 +52,8 @@ class CorralHerdr < Formula
   end
 
   resource "tomlkit" do
-    url "https://files.pythonhosted.org/packages/94/96/e07752635b98536177fa1f37671c8f3cdde2e724c6bcf6034b2cfb571565/tomlkit-0.15.1.tar.gz"
-    sha256 "e25bbf38843005246210a12982776f27f99cb9be67160e14434d0c0d21ee1e97"
+    url "https://files.pythonhosted.org/packages/c9/85/4a7c68111c057a6498f5bc721ef93b388b420bb31d7020759f18a5f0c2ec/tomlkit-0.15.3.tar.gz"
+    sha256 "b3c3020ec1a4bd469d12e31fb4da938e7f6ba758cdbec3fd9047db63120eaf81"
   end
 
   resource "typing-extensions" do
