@@ -3,8 +3,8 @@ class Cheztui < Formula
 
   desc "Clean, fast TUI for chezmoi"
   homepage "https://github.com/chocs-cat/cheztui"
-  url "https://files.pythonhosted.org/packages/a7/fa/a7e0770d9ad055a0f2b4c9e8598a5e82f7acfa1a445829c034b62bd0ef50/cheztui-0.1.1.tar.gz"
-  sha256 "89dccd4940a0dffc8408adc2bf06c652aab7b52fdacf0a5c3e2593c00ab1ea14"
+  url "https://files.pythonhosted.org/packages/3b/40/74e22b5c8020ee7516f6abbfa38fd060b4de82ece440e8239a8a5ec9440d/cheztui-0.1.2.tar.gz"
+  sha256 "54e4cd4748deda75d2dec16c397060efffb560f073bf6a15a0e35f116deba951"
   license "MIT"
 
   depends_on "rust" => :build
@@ -62,8 +62,8 @@ class Cheztui < Formula
   end
 
   resource "tomlkit" do
-    url "https://files.pythonhosted.org/packages/94/96/e07752635b98536177fa1f37671c8f3cdde2e724c6bcf6034b2cfb571565/tomlkit-0.15.1.tar.gz"
-    sha256 "e25bbf38843005246210a12982776f27f99cb9be67160e14434d0c0d21ee1e97"
+    url "https://files.pythonhosted.org/packages/c9/85/4a7c68111c057a6498f5bc721ef93b388b420bb31d7020759f18a5f0c2ec/tomlkit-0.15.3.tar.gz"
+    sha256 "b3c3020ec1a4bd469d12e31fb4da938e7f6ba758cdbec3fd9047db63120eaf81"
   end
 
   resource "typing-extensions" do
