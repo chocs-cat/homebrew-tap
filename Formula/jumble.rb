@@ -3,8 +3,8 @@ class Jumble < Formula
 
   desc "Random string generator with a command-line interface and a terminal UI"
   homepage "https://github.com/chocs-cat/jumble"
-  url "https://files.pythonhosted.org/packages/a6/69/039f5b034fec2d6a4327efad6f25976d026e79477844ccbd76e0d6441be0/jumble_cli-0.1.2.tar.gz"
-  sha256 "17bbc1523945942477a251c1a8d5f2405f28c286fdf6e61288cb7bca647e107a"
+  url "https://files.pythonhosted.org/packages/53/e6/edd6347b3115886b52a74bfd62b300a01c1bf0f940a29bce486fd81258e2/jumble_cli-0.2.0.tar.gz"
+  sha256 "39e12d863118dc57ecb4281854fc65c885d5411e955763ca58cb4ba11d459884"
   license "MIT"
 
   depends_on "python@3.14"
@@ -50,8 +50,8 @@ class Jumble < Formula
   end
 
   resource "tomlkit" do
-    url "https://files.pythonhosted.org/packages/94/96/e07752635b98536177fa1f37671c8f3cdde2e724c6bcf6034b2cfb571565/tomlkit-0.15.1.tar.gz"
-    sha256 "e25bbf38843005246210a12982776f27f99cb9be67160e14434d0c0d21ee1e97"
+    url "https://files.pythonhosted.org/packages/c9/85/4a7c68111c057a6498f5bc721ef93b388b420bb31d7020759f18a5f0c2ec/tomlkit-0.15.3.tar.gz"
+    sha256 "b3c3020ec1a4bd469d12e31fb4da938e7f6ba758cdbec3fd9047db63120eaf81"
   end
 
   resource "typing-extensions" do
