@@ -3,8 +3,8 @@ class Jumble < Formula
 
   desc "Random string generator with a command-line interface and a terminal UI"
   homepage "https://github.com/chocs-cat/jumble"
-  url "https://files.pythonhosted.org/packages/53/e6/edd6347b3115886b52a74bfd62b300a01c1bf0f940a29bce486fd81258e2/jumble_cli-0.2.0.tar.gz"
-  sha256 "39e12d863118dc57ecb4281854fc65c885d5411e955763ca58cb4ba11d459884"
+  url "https://files.pythonhosted.org/packages/0b/af/d1f8818df8de667f66ae6456ea553cc1a670ead28f422e75dcb8b0f3b890/jumble_cli-0.3.0.tar.gz"
+  sha256 "694ddf68c5883d64602bbe08bd26b8f40ba47bec4e252d9cc289564869ab0e98"
   license "MIT"
 
   depends_on "python@3.14"
