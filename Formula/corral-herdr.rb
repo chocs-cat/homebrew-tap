@@ -3,8 +3,8 @@ class CorralHerdr < Formula
 
   desc "Round up your projects into herdr workspaces"
   homepage "https://github.com/chocs-cat/corral"
-  url "https://files.pythonhosted.org/packages/52/c7/847bf40daffdfa662be7150f57dd943646d0a3890fe6fecb80a3cafdd5b7/corral_herdr-0.17.0.tar.gz"
-  sha256 "7e701c26e0bd10f70dd873863e9343757b20cf5acb475efe5827f5c0b92998bf"
+  url "https://files.pythonhosted.org/packages/ad/8b/9ab9bfc10fd8d6f46a8588df42f724518f56c6f84338d620e71a82d722d7/corral_herdr-0.17.1.tar.gz"
+  sha256 "4ed97a95f4f7bb24770a2ced42c8f1abada8fb7e4835d9c7b9aecaa0f5375656"
   license "MIT"
 
   depends_on "python@3.14"
