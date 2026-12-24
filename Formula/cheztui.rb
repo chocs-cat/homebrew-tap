@@ -3,8 +3,8 @@ class Cheztui < Formula
 
   desc "Clean, fast TUI for chezmoi"
   homepage "https://github.com/chocs-cat/cheztui"
-  url "https://files.pythonhosted.org/packages/3b/40/74e22b5c8020ee7516f6abbfa38fd060b4de82ece440e8239a8a5ec9440d/cheztui-0.1.2.tar.gz"
-  sha256 "54e4cd4748deda75d2dec16c397060efffb560f073bf6a15a0e35f116deba951"
+  url "https://files.pythonhosted.org/packages/31/8c/fb960b45972c512e71e3deee26652adfa5bbda62ba57740bd1d2d294263e/cheztui-0.2.0.tar.gz"
+  sha256 "9587704d68d57943a2785f9d5b6f4c75f0772975fb7b9db41717742ec3ac3ec5"
   license "MIT"
 
   depends_on "rust" => :build
