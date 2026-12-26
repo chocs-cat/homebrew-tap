@@ -3,8 +3,8 @@ class Tack < Formula
 
   desc "Deploy agent skills to Claude Code and Codex from one manifest"
   homepage "https://github.com/chocs-cat/tack"
-  url "https://files.pythonhosted.org/packages/dc/9b/178207e85e61d03bef302111962d8e953864f8bc58fcd034202641a8dbba/tack_agents-0.9.1.tar.gz"
-  sha256 "0d76fbdc5133ecb2eaac86f2e198fc9604d1d870579bb637bb07289e07b13fb4"
+  url "https://files.pythonhosted.org/packages/9d/8b/db36f3bb739d77ed3f0a3e41d584d77cb56c8fb592048e758451c15d7b4f/tack_agents-0.10.0.tar.gz"
+  sha256 "6903ebf1e5dcdff2cb3c9ae50bf53f03ffdf4a90d0a2ef1439eef3cd67ec76b1"
   license "MIT"
 
   depends_on "python@3.14"
