@@ -4,7 +4,6 @@ Homebrew formulae from chocs-cat.
 
 | Formula | What it is |
 |---|---|
-| [`cheztui`](https://github.com/chocs-cat/cheztui) | A TUI for chezmoi: see what drifted, which side changed, and fix it with one key. |
 | [`corral-herdr`](https://github.com/chocs-cat/corral) | Round up your projects into [herdr](https://herdr.dev) workspaces, from a TUI or a CLI. |
 | [`tack`](https://github.com/chocs-cat/tack) | Deploy agent skills to Claude Code and Codex from one manifest, and audit projects so either agent sees the same instructions, skills and hooks. |
 
@@ -23,7 +22,6 @@ To trust a single formula instead, install it by its full name, as below.
 ## Install
 
 ```sh
-brew install chocs-cat/tap/cheztui
 brew install chocs-cat/tap/corral-herdr
 brew install chocs-cat/tap/tack
 ```
