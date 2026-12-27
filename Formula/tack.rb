@@ -3,15 +3,15 @@ class Tack < Formula
 
   desc "Deploy agent skills to Claude Code and Codex from one manifest"
   homepage "https://github.com/chocs-cat/tack"
-  url "https://files.pythonhosted.org/packages/d3/74/0d0a648833ef5ea17e97235c8a7ad8bce2182ce082a21f2edd16abd8e57b/tack_agents-0.10.2.tar.gz"
-  sha256 "e662b13870fe52b05ec1f6c318573c609cc1115dc4771b43ba733fc019737a03"
+  url "https://files.pythonhosted.org/packages/03/8d/5f8faf5b8c043fd65a25e2c0a728d00b9b29561fa2e667bfd43899974a6c/tack_agents-0.11.0.tar.gz"
+  sha256 "865091e7097e650054953c35f285e063b14eb20a6b60e1553228681dfba6842c"
   license "MIT"
 
   depends_on "python@3.14"
 
   resource "catkit-py" do
-    url "https://files.pythonhosted.org/packages/64/9c/c160eddaf40d9cd238e119f3c5af85127eb8b70b33fa75abc3b283004d92/catkit_py-0.1.0.tar.gz"
-    sha256 "1d74692ecd8a4d430fa8b050b27f29e1e27828d35e02ca72b1541bed74c274e4"
+    url "https://files.pythonhosted.org/packages/00/62/e693908b96ced31c02be6a95153dbc94ee0414bcfd7aa5e858e5b9d2befb/catkit_py-0.2.0.tar.gz"
+    sha256 "4fa3fe932e8bbcc0b3da4dc40e5bdb882cc505c6c47ef39ceccb7daf65a19e22"
   end
 
   resource "linkify-it-py" do
