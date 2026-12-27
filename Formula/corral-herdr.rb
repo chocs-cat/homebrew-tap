@@ -3,13 +3,18 @@ class CorralHerdr < Formula
 
   desc "Round up your projects into herdr workspaces"
   homepage "https://github.com/chocs-cat/corral"
-  url "https://files.pythonhosted.org/packages/94/43/93397ba7784d0ec96910266f632e54533d32f737bcf02bfb10df2b02e624/corral_herdr-0.24.0.tar.gz"
-  sha256 "3b0b073f1675d866424fafb3c6b776d0c90a551515444b03a18d6a534c5ccbb0"
+  url "https://files.pythonhosted.org/packages/67/f1/7e9b49496583c988b8a85e64ece0ac1632424d397a7f7c46817dd9ee43f7/corral_herdr-0.24.1.tar.gz"
+  sha256 "dffc1f4b606a456b70540f17671d543248a943e8bfd92b4bfc1c764b8340abe7"
   license "MIT"
 
   depends_on "python@3.14"
 
   conflicts_with "corral", because: "both install a `corral` binary"
+
+  resource "catkit-py" do
+    url "https://files.pythonhosted.org/packages/e3/1b/f561cccc1f1e5e8c11ae5fb843b0ab6565c5618520b47d826a6ab8502426/catkit_py-0.1.0-py3-none-any.whl"
+    sha256 "225748ec8302efbb78a3262232e3bf532e1f74e06be696bab106cccf766accbd"
+  end
 
   resource "linkify-it-py" do
     url "https://files.pythonhosted.org/packages/13/d4/1152d1c7ab42d8b908be64fd200ddc870dc9d4925e951198702084aa1a7d/linkify_it_py-2.2.0-py3-none-any.whl"
