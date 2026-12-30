@@ -1,10 +1,10 @@
 class Tack < Formula
   include Language::Python::Virtualenv
 
-  desc "Deploy agent skills to Claude Code and Codex from one manifest"
+  desc "Deploy agent skills to Claude Code, Codex and Antigravity from one manifest"
   homepage "https://github.com/chocs-cat/tack"
-  url "https://files.pythonhosted.org/packages/ef/bc/e72d1fe675c5e76067f635c3c06720f6b39c5c39f0c82b92852662110ce6/tack_agents-0.12.0.tar.gz"
-  sha256 "194e2792c98550def3e75e3da857435f09162aee9c5d6d07664aea0fd2187c06"
+  url "https://files.pythonhosted.org/packages/48/bf/2b752393cc1cf0a2a72b705644dfe76b5d684877a0b63114fd32a2c0d472/tack_agents-0.13.0.tar.gz"
+  sha256 "849d5838f70481141064c37118b4148cb115156224b0b9764f9e5a4faf83a80a"
   license "MIT"
 
   depends_on "python@3.14"
